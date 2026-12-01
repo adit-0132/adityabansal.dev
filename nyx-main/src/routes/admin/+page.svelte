@@ -65,6 +65,8 @@ export interface ExperienceEntry {
 	endDate?: string;
 	details?: string;
 	logoScale?: number;
+	page?: string;
+	secondLogo?: { url: string; alt: string };
 }
 
 export interface NavItem {

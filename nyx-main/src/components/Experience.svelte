@@ -30,8 +30,15 @@
 								class="flex max-h-8 min-h-7 w-auto min-w-6 grow-9 object-contain"
 								style={item.logoScale ? `transform: scale(${item.logoScale})` : ''}
 							/>
+							{#if item.secondLogo}
+								<img
+									src={item.secondLogo.url}
+									alt={item.secondLogo.alt}
+									class="flex max-h-8 min-h-7 w-auto min-w-6 grow-9 object-contain"
+								/>
+							{/if}
 							<span class="text-subtext1 group-hover:text-text group-focus-visible:text-text">
-								<span class="whitespace-nowrap">
+								<span class="md:whitespace-nowrap">
 									<span class={past ? '' : 'text-text font-medium'}>{item.company}</span>
 									{#if past}
 										<span class="text-overlay0 text-xs"> (Past)</span>
@@ -57,6 +64,13 @@
 									class="h-10 w-auto max-w-[4rem] flex-shrink-0 rounded-md object-contain p-1"
 									style={item.logoScale ? `transform: scale(${item.logoScale})` : ''}
 								/>
+								{#if item.secondLogo}
+									<img
+										src={item.secondLogo.url}
+										alt={item.secondLogo.alt}
+										class="h-10 w-auto max-w-[4rem] flex-shrink-0 rounded-md object-contain p-1"
+									/>
+								{/if}
 								<div>
 									<h4 class="text-text group-hover:text-accent font-semibold transition-colors">
 										{item.company}

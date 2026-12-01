@@ -28,6 +28,10 @@ export interface ExperienceEntry {
 	endDate?: string;
 	details?: string;
 	logoScale?: number;
+	/** A page on this site with the full story, linked from /experiences */
+	page?: string;
+	/** A second logo shown beside the first, like the programme the work was done through */
+	secondLogo?: { url: string; alt: string };
 }
 
 export interface NavItem {
@@ -125,16 +129,42 @@ export const site = {
 		wakatime: '',
 		calcom: ''
 	},
+	// Newest first, as the home page shows them; /experiences lists them oldest first
 	experience: [
+		{
+			company: 'R Consortium',
+			role: 'ISC Grant Recipient',
+			url: 'https://r-consortium.org/',
+			logoUrl: '/logos/r-consortium.svg',
+			logoAlt: 'R Consortium logo',
+			startDate: '2026-11',
+			page: '/rconsortium-grant',
+			details:
+				'Funded to build babelrd, a companion to rdlocal that machine-drafts translations of R help pages, checks that every page still renders, and hands the drafts to people to review.'
+		},
 		{
 			company: 'R Project for Statistical Computing',
 			role: 'Google Summer of Code Developer',
 			url: 'https://www.r-project.org/',
 			logoUrl: '/logos/r-project.svg',
 			logoAlt: 'R Project logo',
+			secondLogo: { url: '/logos/gsoc.svg', alt: 'Google Summer of Code logo' },
 			startDate: '2026-05',
+			endDate: '2026-08',
+			page: '/gsoc',
 			details:
-				'Building an R package that section-translates help pages via a utils:::.getHelpFile() shim, supporting static, install-dynamic, and render-dynamic Rd macro content.'
+				'Built an R package that section-translates help pages via a utils:::.getHelpFile() shim, supporting static, install-dynamic, and render-dynamic Rd macro content.'
+		},
+		{
+			company: 'Baaz · Suprflo',
+			role: 'AI Engineering Intern',
+			url: 'https://suprflo.com',
+			logoUrl: '/logos/suprflo.svg',
+			logoAlt: 'Suprflo logo',
+			startDate: '2026-05',
+			endDate: '2026-08',
+			details:
+				'Took Suprflo, a memory layer for AI agents, from scratch to v1: a bi-temporal memory engine on PostgreSQL and pgvector that scores 92.1% on the LoCoMo benchmark, with a REST API, Python and TypeScript SDKs, and an MCP server.'
 		},
 		{
 			company: 'Logit',
@@ -152,7 +182,7 @@ export const site = {
 		main: [
 			{ title: 'About', href: '/about' },
 			{ title: 'Projects', href: '/projects' },
-			{ title: 'GSoC', href: '/gsoc' },
+			{ title: 'Experiences', href: '/experiences' },
 			{ title: 'Pics', href: '/pics' }
 		] as NavItem[],
 		more: [{ title: 'Socials', href: '/socials' }] as NavItem[]

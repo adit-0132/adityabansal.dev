@@ -28,6 +28,7 @@ export interface ExperienceTimelineItem {
 	endDate?: string;
 	details?: string;
 	logoScale?: number;
+	secondLogo?: { url: string; alt: string };
 }
 
 export const experienceTimeline: ExperienceTimelineItem[] = site.experience;
