@@ -9,8 +9,13 @@ export const Home = {
 			text: 'LinkedIn',
 			icon: IconBrandLinkedin
 		},
-		site.socials.x && { href: site.socials.x, text: '', icon: IconBrandX }
-	].filter(Boolean) as { href: string; text: string; icon: typeof IconBrandGithub }[]
+		site.socials.x && { href: site.socials.x, text: '', label: 'X', icon: IconBrandX }
+	].filter(Boolean) as {
+		href: string;
+		text: string;
+		label?: string;
+		icon: typeof IconBrandGithub;
+	}[]
 };
 
 export interface ExperienceTimelineItem {

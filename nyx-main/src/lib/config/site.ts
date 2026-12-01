@@ -118,7 +118,8 @@ export const site = {
 	socials: {
 		github: 'https://github.com/adit-0132',
 		linkedin: 'https://linkedin.com/in/aditya-bansal-jiit',
-		x: '',
+		x: 'https://x.com/adityabans1342',
+		telegram: 'https://t.me/adi0132',
 		bluesky: '',
 		instagram: '',
 		wakatime: '',

@@ -4,6 +4,7 @@ import {
 	IconBrandGithub,
 	IconBrandInstagram,
 	IconBrandLinkedin,
+	IconBrandTelegram,
 	IconBrandX
 } from '@tabler/icons-svelte';
 import Wakatime from '$lib/icons/Wakatime.svelte';
@@ -77,6 +78,7 @@ const allSocials: SocialLink[] = [
 	{ url: site.socials.github, label: 'GitHub', icon: IconBrandGithub, footer: true },
 	{ url: site.socials.linkedin, label: 'LinkedIn', icon: IconBrandLinkedin, footer: true },
 	{ url: site.socials.x, label: 'X', icon: IconBrandX, footer: true },
+	{ url: site.socials.telegram, label: 'Telegram', icon: IconBrandTelegram, footer: false },
 	{ url: site.socials.bluesky, label: 'Bluesky', icon: IconBrandBluesky, footer: false },
 	{ url: site.socials.instagram, label: 'Instagram', icon: IconBrandInstagram, footer: true },
 	{

@@ -66,6 +66,7 @@
 				<LinkWithIcon
 					href={link.href}
 					text={link.text}
+					label={link.label}
 					icon={link.icon}
 					external={true}
 					class="text-sm"

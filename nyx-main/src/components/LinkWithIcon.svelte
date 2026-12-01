@@ -4,12 +4,14 @@
 	type Props = {
 		href: string;
 		text: string;
+		/** Names the link for screen readers when it shows only an icon */
+		label?: string;
 		icon?: Icon;
 		external?: boolean;
 		class?: string;
 	};
 
-	let { href, text, icon, external = false, class: extraClasses = '' }: Props = $props();
+	let { href, text, label, icon, external = false, class: extraClasses = '' }: Props = $props();
 
 	const target = $derived(external ? '_blank' : undefined);
 	const rel = $derived(external ? 'noopener noreferrer' : undefined);
@@ -19,11 +21,14 @@
 	{href}
 	{target}
 	{rel}
+	aria-label={label}
 	class={`text-subtext1 hover:text-accent inline-flex items-center gap-1.5 transition-colors duration-200 ${extraClasses}`}
 >
 	{#if icon}
 		{@const IconComponent = icon}
 		<IconComponent size={18} stroke={1.5} class="shrink-0" />
 	{/if}
-	<span>{text}</span>
+	{#if text}
+		<span>{text}</span>
+	{/if}
 </a>

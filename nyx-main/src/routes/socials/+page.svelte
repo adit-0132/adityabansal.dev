@@ -60,6 +60,8 @@
 								@{social.url.split('/').pop()}
 							{:else if social.url.includes('x.com') || social.url.includes('twitter.com')}
 								@{social.url.split('/').pop()}
+							{:else if social.url.includes('t.me/')}
+								@{social.url.split('/').pop()}
 							{:else if social.url.includes('linkedin.com/in/')}
 								{social.url.split('/in/')[1]?.replace('/', '')}
 							{:else if social.url.includes('instagram.com')}

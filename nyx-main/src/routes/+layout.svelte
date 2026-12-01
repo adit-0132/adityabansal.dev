@@ -61,6 +61,7 @@
 			sameAs: [
 				Site.out.github,
 				Site.out.linkedin,
+				Site.out.x,
 				Site.out.instagram,
 				Site.out.bluesky,
 				Site.out.wakatime
